@@ -1,4 +1,3 @@
-# Content Management System
 
 The website includes a custom made Content Management System that can be accessed under the http://www.grida.no/manage URL. Only users with Admin accounts can login to the back-office. A simple to use role based system is in place to ensure some hierarchy in the management of the website’s content:
 
