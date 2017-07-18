@@ -1,1 +1,1 @@
-Welcome to the grid-arendal wiki!
+Please use the navigation to access the real content! =)
